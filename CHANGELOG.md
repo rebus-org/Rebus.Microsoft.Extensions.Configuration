@@ -16,6 +16,10 @@
 ## 1.2.0
 * Extend allowed version ranges - thanks [Freddie-H]
 
+## 1.3.0
+* Support modern .NET targets and configuration versions - thanks [amroel]
+
 --
 
+[amroel]: https://github.com/amroel
 [Freddie-H]: https://github.com/Freddie-H
